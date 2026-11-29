@@ -65,7 +65,7 @@ Los proyectos de Programación 1 y 2 se desarrollaron principalmente en **NetBea
 
 ---
 
-## 📚 Temas cubiertos
+##  Temas cubiertos
 
 ### **Programación 1** — 2° semestre (2025)
 - Fundamentos de programación orientada a objetos: clases, objetos, atributos, métodos y encapsulamiento
