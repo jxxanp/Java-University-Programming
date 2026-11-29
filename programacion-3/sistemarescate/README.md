@@ -1,4 +1,4 @@
-# Sistema de Rescate 🤖
+# Sistema de Rescate 
 
 Taller de Programación 3 — Universidad de Córdoba  
 **Autor:** Juan Paulo Lugo Rico  
