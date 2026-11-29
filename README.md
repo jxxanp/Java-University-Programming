@@ -14,7 +14,7 @@ Repositorio personal que reúne los proyectos, talleres y trabajos desarrollados
 java-university-projects/
 ├── programacion-1/       # Proyectos del 2° semestre (2025)
 ├── programacion-2/       # Proyectos del 3° semestre (2026-1)
-└── programacion-3/       # Proyectos del 4° semestre (2026-2, finalizado)
+└── programacion-3/       # Proyectos del 4° semestre (2026-2)
 ```
 
 Cada carpeta de semestre contiene sus proyectos organizados individualmente, junto con un `README.md` que describe los contenidos y trabajos desarrollados en la asignatura.
