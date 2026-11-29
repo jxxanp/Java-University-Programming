@@ -47,7 +47,7 @@ Cada carpeta de semestre contiene sus proyectos organizados individualmente, jun
 
 ## 🛠️ Cómo ejecutar cualquier proyecto
 
-Los proyectos de Programación 1 y 2 se desarrollaron principalmente en **NetBeans IDE**. Los proyectos recientes de Programación 3 utilizan **IntelliJ IDEA**.
+Los proyectos de Programación 1 y 2 se desarrollaron principalmente en **NetBeans IDE**. Los proyectos de Programación 3 utilizan **IntelliJ IDEA**.
 
 **Requisitos:**
 - Java JDK 8 o superior
