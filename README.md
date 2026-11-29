@@ -10,11 +10,11 @@ Repositorio personal que reúne los proyectos, talleres y trabajos desarrollados
 
 ## 📁 Estructura del repositorio
 
-```
+```text
 java-university-projects/
 ├── programacion-1/       # Proyectos del 2° semestre (2025)
-├── programacion-2/       # Proyectos del 3° semestre (2026)
-└── programacion-3/       # Proyectos del 4° semestre (en curso)
+├── programacion-2/       # Proyectos del 3° semestre (2026-1)
+└── programacion-3/       # Proyectos del 4° semestre (2026-2, finalizado)
 ```
 
 Cada carpeta de semestre contiene sus proyectos organizados individualmente, junto con un `README.md` que describe los contenidos y trabajos desarrollados en la asignatura.
@@ -67,24 +67,41 @@ Los proyectos de Programación 1 y 2 se desarrollaron principalmente en **NetBea
 
 ## 📚 Temas cubiertos
 
-**Programación 1** — 2° semestre (2025)
-- Clases, objetos, atributos, métodos y encapsulamiento
+### **Programación 1** — 2° semestre (2025)
+- Fundamentos de programación orientada a objetos: clases, objetos, atributos, métodos y encapsulamiento
+- Constructores y creación de objetos
+- Operaciones y métodos para modelar números racionales
+- Operaciones aritméticas y normalización de fracciones mediante el máximo común divisor (MCD)
 - Vectores y arrays de objetos
-- Vectores paralelos y manejo de inventarios
-- Interfaces gráficas con Swing y JFrame
+- Vectores paralelos para almacenar y relacionar datos de productos
+- Registro, consulta y actualización de información de inventarios
+- Estructuras condicionales y reglas de negocio para descuentos por volumen y obsequios
+- Modelado de entidades de dominio: cuentas bancarias, vehículos y trabajadores
+- Cálculos de saldo, depósitos, retiros, transferencias, intereses y simulación de inversión
+- Búsqueda de registros y manejo de estados (por ejemplo, vehículos disponibles o vendidos)
+- Interfaces gráficas de escritorio con Java Swing y JFrame
 - Componentes gráficos: JButton, JTextField, JComboBox y JTable
-- Métodos de búsqueda y ordenamiento
+- Eventos e interacción entre formularios y lógica de aplicación
+- Visualización de registros en tablas y operaciones básicas de consulta
 
-**Programación 2** — 3° semestre (2026)
-- Herencia y polimorfismo
-- Clases abstractas e interfaces
-- Jerarquías de herencia multinivel
-- Sobrescritura de métodos
-- Estructuras de datos: listas enlazadas y nodos
-- Patrones de diseño básicos (MVC)
-- Manejo de colecciones (ArrayList)
+### **Programación 2** — 3° semestre (2026-1)
+- Herencia y especialización de clases mediante jerarquías
+- Herencia simple y multinivel
+- Clases abstractas y métodos abstractos
+- Interfaces y contratos de comportamiento
+- Encapsulamiento, reutilización de código y organización de responsabilidades
+- Sobrescritura de métodos (`@Override`) y comportamiento polimórfico
+- Modelado de entidades y relaciones entre objetos
+- Composición de modelos de dominio para sistemas de pedidos (clientes, productos, líneas y pedidos)
+- Manejo de colecciones, incluyendo `ArrayList`
+- Estructuras de datos implementadas manualmente: nodos y listas simplemente enlazadas
+- Operaciones sobre listas: inserción al inicio y al final, búsqueda y eliminación
+- Separación entre interfaz gráfica, lógica y gestión de datos
+- Patrón arquitectónico MVC (Modelo–Vista–Controlador)
+- Desarrollo de interfaces gráficas con Swing, formularios y tablas (`JTable`)
+- Aplicación de la programación orientada a objetos en sistemas de gestión de personas, empleados, estudiantes, selección deportiva y pedidos
 
-**Programación 3** — 4° semestre (2026)
+### **Programación 3** — 4° semestre (2026-2, finalizado)
 - Principios de programación orientada a objetos: encapsulamiento, herencia, abstracción y polimorfismo
 - Diseño de jerarquías de clases y reutilización de código mediante herencia
 - Interfaces y clases abstractas
